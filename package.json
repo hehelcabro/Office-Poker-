@@ -1,0 +1,11 @@
+{
+  "name": "gilded-room-poker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node office-server.cjs"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
